@@ -1,0 +1,1 @@
+export const config = {"mode":"production","url":"https://mcjunjzjxhgffkclktlt.supabase.co","key":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1janVuanpqeGhnZmZrY2xrdGx0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY3MjQxMDAsImV4cCI6MjExMjMwMDEwMH0.b6Sfyy8HTrHdO_bj1fQTjVn2tKS2QNCttxR7Thi0eZk","base":"./","version":"1.0.0"};

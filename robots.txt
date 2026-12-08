@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Hash routes are client-side. This is not an access-control mechanism.
